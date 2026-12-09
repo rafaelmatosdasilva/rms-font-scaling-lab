@@ -1,6 +1,6 @@
 # Font Scaling Lab
 
-[![build](https://github.com/rafaelmatosdasilva/rms-figma-font-scaling-lab/actions/workflows/build.yml/badge.svg)](https://github.com/rafaelmatosdasilva/rms-figma-font-scaling-lab/actions/workflows/build.yml)
+[![build](https://github.com/rafaelmatosdasilva/rms-font-scaling-lab/actions/workflows/build.yml/badge.svg)](https://github.com/rafaelmatosdasilva/rms-font-scaling-lab/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Stress test layouts under text scaling**
@@ -69,7 +69,7 @@ The design system (theme, shared UI and the build tools) comes from
 
 ## Contact
 
-Feedback and ideas are welcome. The best place is an issue: [open one](https://github.com/rafaelmatosdasilva/rms-figma-font-scaling-lab/issues/new/choose) for something that broke or an idea, and every issue gets an answer within a week. Pull requests aren't accepted ([Contributing](.github/CONTRIBUTING.md)).
+Feedback and ideas are welcome. The best place is an issue: [open one](https://github.com/rafaelmatosdasilva/rms-font-scaling-lab/issues/new/choose) for something that broke or an idea, and every issue gets an answer within a week. Pull requests aren't accepted ([Contributing](.github/CONTRIBUTING.md)).
 
 Or write directly:
 
