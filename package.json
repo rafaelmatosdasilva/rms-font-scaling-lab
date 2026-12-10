@@ -28,6 +28,24 @@
     "vitest": "^2.1.0"
   },
   "rmsWeb": {
-    "select": "modal"
+    "select": "modal",
+    "picture": {
+      "select": "panel",
+      "then": [
+        {
+          "after": "preview-result",
+          "click": "#scale-inc"
+        },
+        {
+          "click": "#scan-btn"
+        },
+        {
+          "wait": 2500
+        },
+        {
+          "click": ".issue-item"
+        }
+      ]
+    }
   }
 }
